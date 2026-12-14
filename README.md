@@ -66,15 +66,15 @@ A free course from "what is a token" to multi-agent systems in production: 22 mo
 </td>
 <td width="50%" valign="top">
 
-### [AI Database Analyst](https://github.com/ANI-IN/AI-Database-Analyst)
+### [Short Video Maker](https://github.com/ANI-IN/short-video-maker)
 
-Ask a PostgreSQL database a question in plain English and get a chart and a short summary.
+Make finished videos on your own computer by talking to Claude Code. One command turns a script into a narrated, captioned MP4.
 
-1. Names in the question are matched to real records with fuzzy search.
-2. The model writes SQL against a star schema.
-3. The result is charted and summarized, with the SQL shown so anyone can check it.
+1. Reels and Shorts (9:16) with an ElevenLabs voice, one of 30 animated styles, word by word captions and music.
+2. Product ads and 3D shots (16:9) built as code and rendered to 4K, with no AI video or image generator.
+3. An automatic quality check before the video is saved.
 
-`Node.js` `PostgreSQL` `Llama 3.3 70B on Groq` `Chart.js`
+`Claude Code` `Remotion` `ElevenLabs` `FFmpeg` `Blender`
 
 </td>
 </tr>
@@ -88,8 +88,7 @@ Ask a PostgreSQL database a question in plain English and get a chart and a shor
 | [Multi-Agent Healthcare Assistant](https://github.com/ANI-IN/AI-Driven-Multi-Agent-Healthcare-System-with-n8n) | A coordinator agent hands off to diagnostics, hospital comparison and doctor booking agents. Built in n8n. |
 | [Client Inquiry Responder](https://github.com/ANI-IN/Intelligent-Client-Inquiry-Response-System-with-n8n) | Replies to every new lead from a form within two minutes with a personalized email. Built in n8n. |
 | [MediNotes Pro](https://github.com/ANI-IN/MediNotes-Pro---Full-Stack-AI-Healthcare-SaaS) | Turns a doctor's consultation notes into a structured summary, next steps and a patient email, streamed as it writes. |
-| [Quick.ai](https://github.com/ANI-IN/Full-Stack-AI-SaaS-App) · [Live](https://saas-pi-silk.vercel.app/) | A content creation app with writing, image and resume review tools behind Free and Premium plans. |
-| [Chat With Your CSV](https://github.com/ANI-IN/Hello-Agent) | Ask questions about one or more CSV files and get answers drawn from the data. |
+| [Multi-Agent Creative Studio](https://github.com/ANI-IN/Multi-Agent-Creative-Studio) · [Live](https://ani-in.github.io/Multi-Agent-Creative-Studio/) | Turns one campaign idea into a complete Instagram campaign through six agents working together. A hands-on codelab on Google ADK, A2A and MCP. |
 | [MCP Chat CLI](https://github.com/ANI-IN/mcp-chat-cli) | A terminal chat with Claude that can read and edit documents through the Model Context Protocol. |
 
 ## Background
