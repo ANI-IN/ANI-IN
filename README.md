@@ -13,13 +13,13 @@ At work I ship AI products and grow revenue programs. On my own time I build AI 
 
 Joined as an APM Intern in May 2024, became APM1 in November 2024 and APM2 in November 2025.
 
-| Product | What changed |
+| Work | Result |
 |---|---|
-| **Sales Co-Pilot**, an AI assistant for the sales team | Lead conversion up **10%**, new customer onboarding time down **30%** |
+| **3 AI systems shipped to production** (Sep to Dec 2026): a team knowledge base, automated instructor scheduling and an AI video pipeline | About **20 hours** of manual work saved every week |
+| **Masterclasses**, the company's main top-of-funnel channel | **22 sessions** in three months, about **$160K** in revenue at **3.9x** return on ad spend. **$1.7M+** contributed in 2025 |
+| **Corporate AI training** for 3 business clients, built in-house | **4.97/5** rating, NPS **89**, assessment scores up from **49% to 88%** on the flagship cohort |
+| **Agentic AI curriculum**: two new modules, [Loop Engineering](https://github.com/ANI-IN/loop-engineering) and [Harness Engineering](https://github.com/ANI-IN/harness-engineering-session) | **4.62/5** across 211 live sessions |
 | **Resume Analyzer**, an AI lead generation tool | Lead acquisition cost down **20%**, contributed to **$230K+** in revenue |
-| **US and India masterclasses** | Contributed to **$1.7M+** in 2025 revenue |
-| **India masterclass growth** (Jan to Oct 2026) | **$530K+** in revenue, quarterly revenue up about **35%** from Q1 to Q3 |
-| **AI Launchpad**, a 2 day live event for new customers | **500+** attendees per cohort, **$25K+** in sales pipeline |
 
 That work lives in company systems. Everything below is mine.
 
@@ -68,7 +68,7 @@ A free course from "what is a token" to multi-agent systems in production: 22 mo
 
 ### [Short Video Maker](https://github.com/ANI-IN/short-video-maker)
 
-Make finished videos on your own computer by talking to Claude Code. One command turns a script into a narrated, captioned MP4.
+Make finished videos on your own computer by talking to Claude Code. One command turns a script into a narrated, captioned MP4. Cuts a 6 hour manual edit to about 15 minutes of review.
 
 1. Reels and Shorts (9:16) with an ElevenLabs voice, one of 30 animated styles, word by word captions and music.
 2. Product ads and 3D shots (16:9) built as code and rendered to 4K, with no AI video or image generator.
