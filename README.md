@@ -1,10 +1,13 @@
-# Animesh Kumar
+<img src="assets/banner.svg" alt="Animesh Kumar, AI Product Manager and builder of AI agents" width="100%">
 
-**Associate Product Manager 2 at Interview Kickstart.** At work I ship AI products and grow revenue programs. On my own time I build AI agents end to end, because the best way to judge an AI product decision is to have made it work yourself.
+<p align="center">
+  <a href="https://www.linkedin.com/in/ANI-IN/"><b>LinkedIn</b></a> &nbsp;·&nbsp;
+  <a href="https://leetcode.com/u/ANI-IN/"><b>LeetCode</b></a> &nbsp;·&nbsp;
+  <a href="https://x.com/animeshkcm"><b>X</b></a> &nbsp;·&nbsp;
+  Open to AI PM and PM roles in Delhi NCR or remote
+</p>
 
-[LinkedIn](https://www.linkedin.com/in/ANI-IN/) · [LeetCode](https://leetcode.com/u/ANI-IN/) · [X](https://x.com/animeshkcm) · Open to AI PM and PM roles in Delhi NCR or remote
-
----
+At work I ship AI products and grow revenue programs. On my own time I build AI agents end to end, because the best way to judge an AI product decision is to have made it work yourself.
 
 ## Product work at Interview Kickstart
 
@@ -20,45 +23,62 @@ Joined as an APM Intern in May 2024, became APM1 in November 2024 and APM2 in No
 
 That work lives in company systems. Everything below is mine.
 
----
-
 ## What I build
 
-### [Multi-Agent Customer Support](https://github.com/ANI-IN/Multi-Agent-Customer-Support) · 27 stars, 28 forks
+### [Multi-Agent Customer Support](https://github.com/ANI-IN/Multi-Agent-Customer-Support) &nbsp;<sub>27 stars · 28 forks</sub>
 
-**The problem.** A single chatbot answering customer questions either refuses anything about orders or makes up an answer that sounds right.
+<img src="assets/macs-architecture.svg" alt="Customer question, identity check, supervisor agent, then catalog or invoice agent" width="100%">
 
-**What I built.** A support assistant for a music store in LangGraph. A supervisor agent sends each question to a catalog agent or an invoice agent. Facts come only from 9 SQL tools, never from the model's memory. The assistant verifies who the customer is before showing any account data, remembers their music preferences across sessions, and pauses for a human when it needs more information.
+**Problem.** A single chatbot answering customer questions either refuses anything about orders or makes up an answer that sounds right.
 
-**Choices worth noting.** GPT-4o-mini at temperature 0, because support answers should be cheap and repeatable. 28 tests, CI on every push, Docker setup.
+**What I built.** A support assistant for a music store in LangGraph. A supervisor agent sends each question to a catalog agent or an invoice agent, and facts come only from 9 SQL tools, never from the model's memory. It verifies the customer before showing account data, remembers their music preferences across sessions, and pauses for a human when it needs more information.
+
+**Choices.** GPT-4o-mini at temperature 0, so answers are cheap and repeatable. 28 tests, CI on every push, Docker setup.
 
 `Python` `LangGraph` `OpenAI` `SQLite` `Gradio`
 
 ### [Call Center Intelligence System](https://github.com/ANI-IN/Call-Center-Intelligence-System)
 
-**The problem.** Quality teams review a small sample of calls by hand, so most compliance misses and coaching moments are never seen.
+<img src="assets/ccis-pipeline.svg" alt="Call audio, Whisper transcription, injection check, PII redaction, summary and quality score" width="100%">
 
-**What I built.** A pipeline that takes a call recording and returns a transcript, a summary and a quality score. Whisper transcribes the audio locally. The text is checked for prompt injection (22 patterns) and personal data is redacted before any model sees it. The model scores five weighted areas: problem resolution 30%, empathy 20%, compliance 20%, professionalism 15%, clarity 15%. The overall score is calculated in code rather than by the model, so the same call always gets the same total. Every step is written to an audit log.
+**Problem.** Quality teams review a small sample of calls by hand, so most compliance misses and coaching moments are never seen.
 
-**Choices worth noting.** It runs on GPT-4o (about $0.03 per call), Gemini 2.0 Flash or Llama 3.3 70B on Groq, so a team can trade quality for cost. 86 tests and CI.
+**What I built.** A pipeline that turns a call recording into a transcript, a summary and a quality score across five weighted areas: problem resolution 30%, empathy 20%, compliance 20%, professionalism 15%, clarity 15%. Prompt injection is checked and personal data is redacted before any model sees the text.
+
+**Choices.** The overall score is calculated in code, so the same call always gets the same total. Runs on GPT-4o (about $0.03 per call), Gemini 2.0 Flash or Llama 3.3 70B on Groq, so a team can trade quality for cost. 86 tests and CI.
 
 `Python` `LangGraph` `Whisper` `OpenAI` `Gemini` `Groq`
 
-### [AI Database Analyst](https://github.com/ANI-IN/AI-Database-Analyst)
+<table>
+<tr>
+<td width="50%" valign="top">
 
-**The problem.** People who need numbers from a database wait on someone who can write SQL.
+### [Agentic AI Navigator](https://github.com/ANI-IN/agentic-navigator)
 
-**What I built.** Ask a question in plain English and get a chart and a short summary. The app first matches names in the question to real records with fuzzy search, then writes SQL against a Postgres star schema, then summarizes the result. The generated SQL is shown next to every answer so anyone can check it.
+<a href="https://agentic-navigator-delta.vercel.app"><img src="assets/agentic-navigator.png" alt="Agentic AI Navigator, module 1" width="100%"></a>
 
-`Node.js` `PostgreSQL` `Llama 3.3 70B on Groq` `Chart.js`
+A free course from "what is a token" to multi-agent systems in production: 22 modules in 6 phases, with quizzes and notes. Runs in the browser, no signup.
 
-### [Agentic AI Navigator](https://github.com/ANI-IN/agentic-navigator) · [Live](https://agentic-navigator-delta.vercel.app)
-
-A free course that takes someone from "what is a token" to running multi-agent systems in production: 22 modules in 6 phases, with quizzes and notes. It runs entirely in the browser, with no signup.
+**[Open the live app](https://agentic-navigator-delta.vercel.app)**
 
 `React` `Vite`
 
----
+</td>
+<td width="50%" valign="top">
+
+### [AI Database Analyst](https://github.com/ANI-IN/AI-Database-Analyst)
+
+Ask a PostgreSQL database a question in plain English and get a chart and a short summary.
+
+1. Names in the question are matched to real records with fuzzy search.
+2. The model writes SQL against a star schema.
+3. The result is charted and summarized, with the SQL shown so anyone can check it.
+
+`Node.js` `PostgreSQL` `Llama 3.3 70B on Groq` `Chart.js`
+
+</td>
+</tr>
+</table>
 
 ## Also built
 
@@ -71,8 +91,6 @@ A free course that takes someone from "what is a token" to running multi-agent s
 | [Quick.ai](https://github.com/ANI-IN/Full-Stack-AI-SaaS-App) · [Live](https://saas-pi-silk.vercel.app/) | A content creation app with writing, image and resume review tools behind Free and Premium plans. |
 | [Chat With Your CSV](https://github.com/ANI-IN/Hello-Agent) | Ask questions about one or more CSV files and get answers drawn from the data. |
 | [MCP Chat CLI](https://github.com/ANI-IN/mcp-chat-cli) | A terminal chat with Claude that can read and edit documents through the Model Context Protocol. |
-
----
 
 ## Background
 

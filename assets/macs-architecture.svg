@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300"><rect width="900" height="300" rx="14" fill="#f7f8fd"/><defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6b74a8"/></marker></defs>
+<rect x="30" y="122" width="150" height="56" rx="10" fill="#ffffff" stroke="#c7cdea"/><text x="105" y="156" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1b2040">Customer question</text>
+<line x1="180" y1="150" x2="228" y2="150" stroke="#6b74a8" stroke-width="2" marker-end="url(#a)"/>
+<rect x="230" y="122" width="170" height="56" rx="10" fill="#e8ecff" stroke="#c7cdea"/><text x="315" y="156" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1b2040">Verify identity</text>
+<line x1="400" y1="150" x2="448" y2="150" stroke="#6b74a8" stroke-width="2" marker-end="url(#a)"/>
+<rect x="450" y="122" width="150" height="56" rx="10" fill="#dfe5ff" stroke="#c7cdea"/><text x="525" y="156" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1b2040">Supervisor agent</text>
+<line x1="600" y1="140" x2="660" y2="70" stroke="#6b74a8" stroke-width="2" marker-end="url(#a)"/>
+<line x1="600" y1="160" x2="660" y2="230" stroke="#6b74a8" stroke-width="2" marker-end="url(#a)"/>
+<rect x="662" y="40" width="200" height="56" rx="10" fill="#e6fbf6" stroke="#c7cdea"/><text x="762" y="74" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1b2040">Catalog agent · SQL tools</text>
+<rect x="662" y="200" width="200" height="56" rx="10" fill="#e6fbf6" stroke="#c7cdea"/><text x="762" y="234" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1b2040">Invoice agent · SQL tools</text>
+<text x="450" y="280" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#5b6284">Answers come only from 9 SQL tools · long-term memory of preferences · pauses for human input</text></svg>
