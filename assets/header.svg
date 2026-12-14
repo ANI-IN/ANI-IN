@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
-  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1020"/><stop offset="1" stop-color="#1a1f3d"/></linearGradient></defs>
-  <rect width="1200" height="300" rx="16" fill="url(#g)"/>
-  <text x="64" y="120" font-family="Helvetica, Arial, sans-serif" font-size="52" font-weight="700" fill="#ffffff">Animesh Kumar</text>
-  <text x="64" y="168" font-family="Helvetica, Arial, sans-serif" font-size="24" fill="#8fa3ff">AI Product Manager · Builder of AI agents</text>
-  <text x="64" y="222" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#b6bdd6">APM2 at Interview Kickstart  ·  Gurugram, India</text>
-</svg>
